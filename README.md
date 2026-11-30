@@ -17,14 +17,19 @@ and I automate in both **Playwright (TypeScript)** and **Selenium (Python)**.
 
 📍 Location: New York, NY
 
+ Open to Junior & QA Roles
+
 ## 🧰 Toolbox
+
 - **Automation:** Playwright + TypeScript, Selenium + Python, PyTest
-- **Visual & a11y:** Playwright screenshot comparisons, axe-core, manual WCAG review
+- **Visual:** Playwright screenshot comparisons, axe-core, manual WCAG review
 - **API:** Postman, [requests / Playwright API testing]
+- **CI:** GitHub Actions
 - **Process:** Test plans, Jira-style bug reports, UX heuristic reviews
 - **Learning:** JavaScript (certification in progress)
 
 ## 📂 Featured projects
+
 | Project | What it shows |
 |---|---|
 | [visual-regression-playwright](link) | Screenshot testing across viewports |
@@ -33,4 +38,28 @@ and I automate in both **Playwright (TypeScript)** and **Selenium (Python)**.
 | [playwright-vs-selenium](link) | Same flows in two stacks, with trade-offs |
 | [api-testing-suite](link) | Positive, negative, and boundary cases |
 
-📫 [LinkedIn] · [Email] · Open to junior QA roles
+
+
+
+
+
+
+
+🧠 QA Approach
+
+Design test cases using equivalence partitioning and boundary value analysis
+Execute testing across UI, API, and database layers
+Identify edge cases and failure scenarios
+Document defects with clear reproducibility and impact
+Maintain automation scripts using Selenium Page Object Model (POM)
+
+🐞 Bug Reporting Experience
+Experienced in structured defect reporting in Jira across web and mobile application testing environments.
+
+Reports included:
+Title and summary
+Steps to reproduce
+Expected vs actual results
+Environment details
+Applied across multiple sprint-based QA projects.
+
