@@ -1,6 +1,6 @@
-👤 About Me
+## 👤 About Me
 
-# Hi, I'm [Name] 👋
+# Hi, I'm Dariel Taveras 👋
 **Junior QA Engineer** · Manual & API Testing ·  UI/UX-informed Testing · Automation & Accessibility
 · TypeScript / Python 
 
@@ -52,9 +52,9 @@ Experienced in structured defect reporting in Jira across web and mobile applica
 
 Reports included:
 
--** Title and summary
--** Steps to reproduce
--** Expected vs Actual results
--** Environment details
--** Applied across multiple sprint-based QA projects.
+- Title and summary
+- Steps to reproduce
+- Expected vs Actual results
+- Environment details
+- Applied across multiple sprint-based QA projects.
 
