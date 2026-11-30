@@ -1,0 +1,1 @@
+# Dariel-Taveras---QA-Engineer-Portfolio---Manual-Automated-Testing
