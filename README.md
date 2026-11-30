@@ -39,27 +39,22 @@ and I automate in both **Playwright (TypeScript)** and **Selenium (Python)**.
 | [api-testing-suite](link) | Positive, negative, and boundary cases |
 
 
+## 🧠 QA Approach
 
+-  Design test cases using equivalence partitioning and boundary value analysis
+-  Execute testing across UI, API, and database layers
+-  Identify edge cases and failure scenarios
+-  Document defects with clear reproducibility and impact
+-  Maintain automation scripts using Selenium Page Object Model (POM)
 
-
-
-
-
-🧠 QA Approach
-
-Design test cases using equivalence partitioning and boundary value analysis
-Execute testing across UI, API, and database layers
-Identify edge cases and failure scenarios
-Document defects with clear reproducibility and impact
-Maintain automation scripts using Selenium Page Object Model (POM)
-
-🐞 Bug Reporting Experience
+## 🐞 Bug Reporting Experience
 Experienced in structured defect reporting in Jira across web and mobile application testing environments.
 
 Reports included:
-Title and summary
-Steps to reproduce
-Expected vs actual results
-Environment details
-Applied across multiple sprint-based QA projects.
+
+-** Title and summary
+-** Steps to reproduce
+-** Expected vs Actual results
+-** Environment details
+-** Applied across multiple sprint-based QA projects.
 
