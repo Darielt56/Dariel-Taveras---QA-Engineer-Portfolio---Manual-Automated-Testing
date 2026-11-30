@@ -10,8 +10,8 @@ and I automate in both **Playwright (TypeScript)** and **Selenium (Python)**.
 
 
 📧 Email: D.Taveras15@gmail.com
-🔗 LinkedIn: Dariel Taveras [](url)
-📄 Resume: View Resume[](https://drive.google.com/file/d/1MddwMgEVZmb8OCV2U8VK7ZELGVJp73VF/view?usp=drive_link)
+🔗 LinkedIn: Dariel Taveras [](https://www.linkedin.com/in/dariel-taveras-073816157/)
+📄 Resume: [View Resume](https://drive.google.com/file/d/1MddwMgEVZmb8OCV2U8VK7ZELGVJp73VF/view?usp=drive_link)
 📍 Location: New York, NY
 
 ## 🧰 Toolbox
