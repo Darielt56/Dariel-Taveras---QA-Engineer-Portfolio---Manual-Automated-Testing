@@ -6,7 +6,7 @@
 
 I come from graphic and UX/UI design, so I test for more than "does it work":
 I test whether it looks right, feels usable, and is accessible. I test web applications across UI, API, and localization, 
-and I automate in both **Playwright (TypeScript)** and **Selenium (Python)**.
+and I automate in both **Playwright (TypeScript/JavaScript)** and **Selenium (Python)**.
 
 
 📧 Email: D.Taveras15@gmail.com
