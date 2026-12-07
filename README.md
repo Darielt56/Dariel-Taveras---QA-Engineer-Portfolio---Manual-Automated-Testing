@@ -1,6 +1,6 @@
 ## 👤 About Me
 
-# Hi, I'm Dariel Taveras 👋
+# Hi, I'm Dariel 👋
 **Junior QA Engineer** · Manual & API Testing ·  UI/UX-informed Testing · Automation & Accessibility
 · TypeScript / Python 
 
@@ -17,14 +17,15 @@ and I automate in both **Playwright (TypeScript/JavaScript)** and **Selenium (Py
 
 📍 Location: New York, NY
 
- Open to Junior & QA Roles
+ Open to QA Roles
 
 ## 🧰 Toolbox
 
-- **Automation:** Playwright + TypeScript, Selenium + Python, PyTest
-- **Visual:** Playwright screenshot comparisons, axe-core, manual WCAG review
-- **API:** Postman, [requests / Playwright API testing]
+- **Automation:** Playwright + TypeScript,JavaScript Selenium + Python, PyTest
+- **API:** Postman,
+- **API Documentation:** Swagger, APIDoc
 - **CI:** GitHub Actions
+- **Dev Tools:** Chrome DevTools, Android Studio
 - **Process:** Test plans, Jira-style bug reports, UX heuristic reviews
 - **Learning:** JavaScript (certification in progress)
 
