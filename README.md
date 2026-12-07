@@ -33,11 +33,8 @@ and I automate in both **Playwright (TypeScript/JavaScript)** and **Selenium (Py
 
 | Project | What it shows |
 |---|---|
-| [visual-regression-playwright](link) | Screenshot testing across viewports |
-| [accessibility-audit](link) | axe-core scans plus manual WCAG findings |
-| [ux-heuristic-review](link) | Usability findings with severity and annotated screenshots |
-| [playwright-vs-selenium](link) | Same flows in two stacks, with trade-offs |
 | [api-testing-suite](link) | Positive, negative, and boundary cases |
+
 
 
 ## 🧠 QA Approach
